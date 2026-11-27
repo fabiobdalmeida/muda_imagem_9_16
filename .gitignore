@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+/.venv/
+/build/
+/dist/
+/output_images/*
+!/output_images/.gitkeep

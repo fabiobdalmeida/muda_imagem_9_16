@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muda-imagem-9-16"
+version = "0.2.0"
+description = "Converte imagens para 1080 × 1920 (9:16)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Fábio Almeida", email = "fabiobdalmeida@gmail.com"}]
+dependencies = ["Pillow>=10"]
+
+[project.optional-dependencies]
+windows-build = ["PyInstaller>=6.11,<7"]
+
+[project.urls]
+Repository = "https://github.com/fabiobdalmeida/muda_imagem_9_16"
+
+[project.scripts]
+muda-imagem = "muda_imagem_9_16.main:main"
+
+[project.gui-scripts]
+muda-imagem-gui = "muda_imagem_9_16.gui:main"
+
+[tool.setuptools]
+packages = ["muda_imagem_9_16"]
